@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+msal_cache.json
+*token*cache*.json
+logs/
+*.log
+state/
+*.claim
+.pytest_cache/
+.coverage
+*.csv
+*.bak
